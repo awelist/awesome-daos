@@ -46,6 +46,7 @@
 - **[Tally](https://www.withtally.com/)** - A governance platform for DAOs, providing tools for proposal creation and voting.
 - **[Boardroom](https://www.boardroom.info/)** - A governance aggregator that simplifies participation in DAO decision-making processes.
 - **[Gnosis Zodiac](https://gnosisguild.org/zodiac/)** - A suite of tools for extending the capabilities of Gnosis Safe for DAO governance.
+- **[Treasury Dust & Yield Consolidator](https://github.com/tfitzgerwitness/treasury-dust-consolidator)** - Non-custodial Safe{Wallet} App that batch-sweeps scattered ERC-20 dust into ETH, USDC, or yield assets in a single signature via CoW Protocol.
 
 ## DAO Development Frameworks
 
